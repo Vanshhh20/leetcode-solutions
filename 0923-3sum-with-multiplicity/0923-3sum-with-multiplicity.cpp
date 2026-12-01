@@ -1,34 +1,14 @@
 class Solution {
 public:
-    int threeSumMulti(vector<int>& nums, int target) {
-        const int mod = 1e9 + 7;
-        int n = nums.size();
-        long long sum = 0;
-
-        unordered_map<int, int> freq;
-
-        for (int x : nums) {
-            freq[x]++;
-        }
-
-        for (int i = 0; i < n; i++) {
-            freq[nums[i]]--;
-
-            for (int j = i + 1; j < n; j++) {
-                freq[nums[j]]--;
-
-                int rem = target - nums[i] - nums[j];
-
-                if (freq.count(rem)) {
-                    sum = (sum + freq[rem]) % mod;
-                }
-            }
-
-            for (int j = i + 1; j < n; j++) {
-                freq[nums[j]]++;
+    int threeSumMulti(vector<int>& arr, int target) {
+        unordered_map<int, int> m;
+        int res = 0, mod = 1e9 + 7;
+        for (int i = 0; i < arr.size(); i++) {
+            res = (res + m[target - arr[i]]) % mod;
+            for (int j = 0; j < i; j++) {
+                m[arr[i] + arr[j]]++;
             }
         }
-
-        return sum;
+        return res;
     }
 };
