@@ -140,6 +140,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0231-power-of-two](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0231-power-of-two) |
 ## Hash Table
 |  |
@@ -154,4 +155,8 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Linked List
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
 <!---LeetCode Topics End-->
