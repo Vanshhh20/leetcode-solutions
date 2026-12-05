@@ -34,24 +34,5 @@ public:
   head->next = reverseKGroup(tail, k);// no idea
         return newHead;// no idea
 
-        // MY PREVIOIUS CODE
-        // if(k==1) return head;
-        // ListNode* pre=nullptr;
-        // ListNode* start= head;
-        // ListNode* temp= head; // ye last wli hogi;
-
-// while(temp!=NULL){
-// int cnt=1;
-// if(cnt%k==0){
-// reverseList(pre, temp);
-// }
-// stsart=pre;
-// pre=pre->next;
-// temp=temp->next;
-
-
-
-// }
-// return head;
     }
 };
