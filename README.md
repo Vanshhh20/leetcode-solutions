@@ -128,6 +128,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0923-3sum-with-multiplicity](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -159,4 +160,5 @@
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 <!---LeetCode Topics End-->
