@@ -62,6 +62,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -121,6 +122,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 ## Breadth-First Search
 |  |
 | ------- |
