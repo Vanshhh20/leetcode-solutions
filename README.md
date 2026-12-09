@@ -152,6 +152,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0923-3sum-with-multiplicity](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1357-apply-discount-every-n-orders](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -168,6 +169,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0138-copy-list-with-random-pointer](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Dynamic Programming
 |  |
