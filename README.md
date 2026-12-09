@@ -39,6 +39,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -63,6 +64,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2256-minimum-average-difference](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -152,6 +154,7 @@
 | ------- |
 | [0923-3sum-with-multiplicity](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1357-apply-discount-every-n-orders](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -186,4 +189,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
