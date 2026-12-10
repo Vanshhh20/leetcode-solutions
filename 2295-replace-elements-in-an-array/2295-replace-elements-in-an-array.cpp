@@ -7,13 +7,14 @@ public:
             mp[nums[i]] = i;
         }
 
-        for(auto &p : op) {
-            int x = p[0], y = p[1];
-            int idx = mp[x];
-
-            mp.erase(x);
-            mp[y] = idx;
-            nums[idx] = y;
+          for(auto &o:op){
+            int first=o[0],change=o[1];
+            if(mp.find(first)!=mp.end()){
+                int idx=mp[first];
+                nums[idx]=change;
+                mp[change]=idx;
+                mp.erase(first);
+            }
         }
 
         return nums;
