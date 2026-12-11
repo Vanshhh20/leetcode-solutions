@@ -1,39 +1,26 @@
 class Solution {
 public:
     bool canMakeSubsequence(string s, string t) {
-int n= s.size();
-int m= t.size();
+        int n = s.size(), m = t.size();
+        if (n > m) return false;
 
- if(n>m) return false;
-        vector<int> suf(n + 1, -1);
-        suf[n] = m;
-        int j = m - 1;
-        for (int i = n - 1; i >= 1; i--) {
-            while (j >= 0 && t[j] != s[i]) {
-                j--;
+        int a = -1;
+        int b = -1;
 
+        for (char ch : s) {
+            while (b + 1 < m && t[b + 1] != ch) {
+                b++;
             }
-            if (j < 0) break;
-         suf[i] = j;
-            j--;
+            b = min(a + 1, b + 1);
+
+            while (a + 1 < m && t[a + 1] != ch) {
+                a++;
+            }
+            a++;
+
+            if (b >= m)return false;
         }
 
-   int pre = -1;
-        for (int i = 0; i < n; i++) {
-            if (suf[i + 1] - pre >= 2) {
-                return true;
-            }
-            pre++;
-            while (pre < m && t[pre] != s[i]) {
-                pre++;
-            }
-            if (pre >= m) {
-                break;
-            }
-        }
-
-        return false;
-
-
+        return true;
     }
 };
