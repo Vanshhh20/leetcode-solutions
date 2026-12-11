@@ -45,6 +45,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -142,6 +143,7 @@
 | [0923-3sum-with-multiplicity](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
