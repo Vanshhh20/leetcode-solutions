@@ -16,8 +16,19 @@ public:
 			TreeNode *newNode = new TreeNode(val);
 			return newNode;
 		}
-        if(val< root->val)  root->left = insertIntoBST(root->left, val);
-        else root->right = insertIntoBST(root->right, val);
-        return root;
+        TreeNode* cur=root;
+        while(1){
+            if(root->val>val) {
+                if(root->left) root=root->left;
+                else{ root->left= new TreeNode(val);
+                break;}
+            }
+            else{
+                   if(root->right) root=root->right;
+                else{ root->right= new TreeNode(val);
+                break;}
+            }
+        }
+        return cur;
     }
 };
