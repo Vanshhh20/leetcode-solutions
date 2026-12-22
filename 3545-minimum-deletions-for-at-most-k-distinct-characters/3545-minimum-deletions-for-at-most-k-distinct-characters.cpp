@@ -7,7 +7,7 @@ public:
        for(auto ch: freq){
         if(ch) cnt++;
        }
-      if(cnt<=k) return 0;
+    //   if(cnt<=k) return 0;
        int ans=0;
        sort(freq.begin(),freq.end());
        int req= cnt-k;
