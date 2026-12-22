@@ -15,7 +15,7 @@ public:
 if(req>0 && x){
 ans+=x;
 req--;}
-// if(req<=0) break;
+if(req<=0) break;
        }
 return ans;
     }
