@@ -11,7 +11,7 @@
 class Solution {
 public:
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-      
+        if(root==p || root==q|| !root) return root;
         //3 cases
         //dono alg
         if(p->val<root->val && root->val<q->val) return root;
@@ -23,7 +23,6 @@ if(p->val<root->val && q->val<root->val)
 //dono bde
 if(p->val>root->val && q->val>root->val)
 return lowestCommonAncestor( root->right,  p,  q);
-//   if(root==p || root==q|| !root)
- return root;
+return root;
     }
 };
