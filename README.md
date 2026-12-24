@@ -104,6 +104,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3360-stone-removal-game](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3360-stone-removal-game) |
@@ -264,4 +265,8 @@
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
