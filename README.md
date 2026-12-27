@@ -107,6 +107,7 @@
 | ------- |
 | [0231-power-of-two](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Vanshhh20/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Vanshhh20/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3360-stone-removal-game](https://github.com/Vanshhh20/leetcode-solutions/tree/master/3360-stone-removal-game) |
@@ -129,6 +130,7 @@
 | [0136-single-number](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -149,6 +151,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Sorting
 |  |
@@ -177,6 +180,7 @@
 |  |
 | ------- |
 | [0662-maximum-width-of-binary-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Vanshhh20/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Two Pointers
 |  |
