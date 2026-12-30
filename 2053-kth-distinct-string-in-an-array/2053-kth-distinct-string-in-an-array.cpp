@@ -1,19 +1,27 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        int n= arr.size();
-        vector<string> dist;
-        for(int i=0;i<n;i++){
-            string cur= arr[i];
-            bool diff=true;
-            for(int j=0;j<n;j++){
-                if(j==i) continue;
-                if(arr[j]==cur){ diff=false;
-                break;
-            }}
-            if(diff) dist.push_back(cur);
+        unordered_set<string> distinct;
+        unordered_set<string> duplicate;
+
+        for (auto& str : arr) {
+            
+            if (duplicate.count(str)) continue;
+
+            if (distinct.count(str)) {
+                distinct.erase(str);
+                duplicate.insert(str);
+            } 
+            else distinct.insert(str);
         }
-       if(dist.size()<k) return "";
-       return dist[k-1];
+
+        for (auto& str : arr) {
+            if (!duplicate.count(str)) {
+                k--;
+            }
+            if (k == 0) return str;
+        }
+
+        return "";
     }
 };
